@@ -1,1 +1,28 @@
-/Switch_LED/build
+# ===== Build outputs =====
+/build/
+/CMakeFiles/
+/cmake-build-*/
+
+# ===== VS Code files =====
+.vscode/
+*.code-workspace
+
+# ===== Compiled binaries =====
+*.elf
+*.bin
+*.map
+*.hex
+
+# ===== Temporary / Cache =====
+*.log
+*.pyc
+__pycache__/
+.DS_Store
+
+# ===== ESP-IDF specific =====
+/sdkconfig
+/sdkconfig.old
+
+# ===== Others =====
+/dist/
+/out/
